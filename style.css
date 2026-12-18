@@ -1,0 +1,455 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #07051d;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+/* =========================
+   HERO & BANNER
+========================= */
+
+.hero {
+    text-align: center;
+    padding-bottom: 45px;
+    background: radial-gradient(circle at top, #24105a, #07051d 70%);
+    overflow: hidden;
+}
+
+.poster {
+    display: block;
+    width: 90%;
+    max-width: 850px;
+    max-height: 520px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 0 0 25px 25px;
+    box-shadow: 0 8px 30px rgba(0, 174, 255, 0.25);
+}
+
+.hero-caption {
+    padding: 35px 15px 15px;
+}
+
+.hero-caption p {
+    color: #62dfff;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero-caption h1 {
+    color: #ed9cff;
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(30px, 6vw, 55px);
+    margin: 15px 0 25px;
+    text-shadow: 0 0 15px #a12cff;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.main-button,
+.submit-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #6422e8, #078dff);
+    color: white;
+    text-decoration: none;
+    border: 2px solid #b78aff;
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 0 18px #762bff;
+    transition: 0.3s;
+}
+
+.main-button:hover,
+.submit-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 28px #16cfff;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    width: min(900px, 92%);
+    margin: 35px auto;
+    padding: 35px 25px;
+    border: 1px solid #7436d8;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #171044, #090825);
+    box-shadow: 0 0 22px #31106d;
+}
+
+.section h2,
+.important-information h2 {
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(25px, 5vw, 38px);
+    color: #72dfff;
+    margin-bottom: 25px;
+    text-shadow: 0 0 12px #168bff;
+}
+
+.eyebrow {
+    text-align: center;
+    color: #e49aff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    text-align: center;
+    margin: -10px auto 25px;
+    color: #d5d1ed;
+    max-width: 550px;
+}
+
+/* =========================
+   PARTY DETAILS
+========================= */
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.detail-card {
+    text-align: center;
+    padding: 22px 10px;
+    border: 1px solid #4b9eff;
+    border-radius: 15px;
+    background: #0c1742;
+    box-shadow: 0 0 12px #126aff;
+}
+
+.detail-card span {
+    font-size: 32px;
+}
+
+.detail-card h3 {
+    color: #e49aff;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.detail-card p {
+    font-weight: 700;
+}
+
+/* =========================
+   LOCATION
+========================= */
+
+.location-card {
+    text-align: center;
+    background: #0c1742;
+    border: 1px solid #58cfff;
+    border-radius: 18px;
+    padding: 30px 20px;
+    box-shadow: 0 0 15px #087bff;
+}
+
+.location-icon {
+    font-size: 45px;
+}
+
+.location-card h3 {
+    color: #e49aff;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.location-card p {
+    margin-bottom: 25px;
+}
+
+/* =========================
+   WHAT TO BRING
+========================= */
+
+.checklist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.checklist div {
+    background: #21134b;
+    border: 1px solid #a44aff;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   POOL RULES
+========================= */
+
+.rules-card {
+    background: #10123c;
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #477dff;
+}
+
+.rules-card p {
+    padding: 9px 0;
+    border-bottom: 1px solid #383064;
+}
+
+.rules-card p:last-child {
+    border-bottom: none;
+}
+
+/* =========================
+   IMPORTANT INFORMATION
+========================= */
+
+.important-information {
+    width: min(1000px, 92%);
+    margin: 40px auto;
+    padding: 40px 30px;
+    background: linear-gradient(145deg, #171044, #090825);
+    border: 1px solid #168bff;
+    border-radius: 22px;
+    box-shadow: 0 0 22px #126aff;
+    color: white;
+}
+
+.important-information h2 {
+    margin-bottom: 15px;
+}
+
+.important-information .section-intro {
+    color: #d5d1ed;
+    line-height: 1.7;
+    margin: 0 auto 30px;
+}
+
+.information-card {
+    background: #0c1742;
+    border: 1px solid #5540a3;
+    border-left: 4px solid #a855f7;
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-bottom: 18px;
+    transition: 0.3s ease;
+}
+
+.information-card:hover {
+    transform: translateY(-3px);
+    border-left-color: #00d9ff;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+}
+
+.information-card h3 {
+    color: #e49aff;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.information-card p,
+.information-card li {
+    color: #e4e6ff;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.information-card ul {
+    padding-left: 22px;
+}
+
+.information-card li {
+    margin-bottom: 7px;
+}
+
+/* =========================
+   RSVP FORM
+========================= */
+
+form {
+    background: #0c0b2d;
+    border: 1px solid #5540a3;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+form h3 {
+    color: #e49aff;
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: 600;
+    color: #e2dcff;
+}
+
+form input:not([type="radio"]),
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #6650b6;
+    border-radius: 10px;
+    background: #17143d;
+    color: white;
+    font: inherit;
+    outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #57d7ff;
+    box-shadow: 0 0 10px #168bff;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #aaa2ca;
+}
+
+.choice-group {
+    display: grid;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.choice {
+    background: #21134b;
+    border: 1px solid #7945d9;
+    padding: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.choice input {
+    margin-right: 10px;
+    accent-color: #c05aff;
+}
+
+fieldset {
+    border: none;
+    min-width: 0;
+}
+
+fieldset[hidden] {
+    display: none !important;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #5540a3;
+    margin: 25px 0;
+}
+
+.small-note,
+.privacy-note {
+    color: #c4bfdf;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.privacy-note {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.submit-button {
+    width: 100%;
+    font-size: 16px;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: #72dfff;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 45px 15px;
+    background: #10082e;
+    border-top: 2px solid #7c37ed;
+    color: #d5c9ff;
+}
+
+footer h2 {
+    color: #e49aff;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    .poster {
+        width: 100%;
+        max-height: 380px;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .hero-caption {
+        padding: 25px 15px;
+    }
+
+    .hero-caption p {
+        letter-spacing: 1px;
+    }
+
+    .detail-grid,
+    .checklist {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 25px 17px;
+    }
+
+    .important-information {
+        padding: 30px 18px;
+        margin: 25px auto;
+    }
+
+    .information-card {
+        padding: 18px;
+    }
+
+    form {
+        padding: 18px;
+    }
+}
