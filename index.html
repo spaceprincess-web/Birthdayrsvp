@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -191,22 +192,25 @@
 
         </section>
 
-<!-- PLUS ONE INFORMATION -->
-<section class="information-card plus-one-notice">
 
-    <h3>🎉 Bringing a Plus-One?</h3>
+        <!-- PLUS ONE INFORMATION -->
+        <section class="information-card plus-one-notice">
 
-    <p>
-        Each invited guest is welcome to bring ONE additional guest.
-        Please ensure your parent or guardian approves this arrangement.
-    </p>
+            <h3>🎉 Bringing a Plus-One?</h3>
 
-    <p>
-        Kindly include your plus-one's full name in the
-        Additional Notes section so we can keep track of everyone.
-    </p>
+            <p>
+                Each invited guest is welcome to bring ONE additional guest.
+                Please ensure your parent or guardian approves this arrangement.
+            </p>
 
-</section>
+            <p>
+                Kindly include your plus-one's full name in the
+                Additional Notes section so we can keep track of everyone.
+            </p>
+
+        </section>
+
+
         <!-- RSVP FORM -->
         <section class="section rsvp" id="rsvp">
 
@@ -262,6 +266,7 @@
                 <fieldset id="parentFields" hidden disabled>
 
                     <hr>
+
                     <h3>Parent / Guardian Information</h3>
 
                     <label for="parentName">
@@ -309,6 +314,7 @@
                 <fieldset id="guestFields" hidden disabled>
 
                     <hr>
+
                     <h3>Guest Information 🎉</h3>
 
                     <label for="guestName">Your Full Name *</label>
@@ -412,74 +418,56 @@
                     <hr>
 
 
-                    <!-- EMERGENCY CONTACT -->
-                    <h3>Emergency Contact 🚨</h3>
+                    <!-- EMERGENCY CONTACT FOR GUEST FORMS -->
+                    <fieldset id="guestEmergencyFields" hidden disabled>
 
-                    <p class="small-note">
-                        Who should we contact if there is an emergency
-                        during the party?
-                    </p>
+                        <h3>Emergency Contact 🚨</h3>
 
-                    <label for="emergencyName">
-                        Parent / Guardian Full Name *
-                    </label>
+                        <p class="small-note">
+                            Please provide a parent or guardian's contact
+                            details so we can reach them if there is
+                            an emergency during the party.
+                        </p>
 
-                    <input
-                        type="text"
-                        id="emergencyName"
-                        name="Emergency Contact Name"
-                        placeholder="Enter full name"
-                        required
-                    >
+                        <label for="emergencyName">
+                            Parent / Guardian Full Name *
+                        </label>
 
-                    <label for="emergencyPhone">
-                        Parent / Guardian Phone Number *
-                    </label>
+                        <input
+                            type="text"
+                            id="emergencyName"
+                            name="Emergency Contact Name"
+                            placeholder="Enter full name"
+                            required
+                        >
 
-                    <input
-                        type="tel"
-                        id="emergencyPhone"
-                        name="Emergency Contact Number"
-                        placeholder="Enter phone number"
-                        required
-                    >
+                        <label for="emergencyPhone">
+                            Parent / Guardian Phone Number *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="emergencyPhone"
+                            name="Emergency Contact Number"
+                            placeholder="Enter phone number"
+                            required
+                        >
+
+                    </fieldset>
 
 
-                    <hr>
+                    <!-- PARENT EMERGENCY CONTACT NOTE -->
+                    <div id="parentEmergencyNote" hidden>
 
+                        <h3>Emergency Contact 🚨</h3>
 
-                    <!-- COLLECTION DETAILS -->
-                    <h3>Collection Details 🚗</h3>
+                        <p class="small-note">
+                            The parent or guardian contact details
+                            provided above will be used as the
+                            emergency contact.
+                        </p>
 
-                    <p class="small-note">
-                        Who will be responsible for collecting the child
-                        after the party? This person may be different
-                        from the emergency contact.
-                    </p>
-
-                    <label for="collector">
-                        Full Name of Person Collecting the Child *
-                    </label>
-
-                    <input
-                        type="text"
-                        id="collector"
-                        name="Authorised Collection Person"
-                        placeholder="Enter collector's full name"
-                        required
-                    >
-
-                    <label for="collectorPhone">
-                        Collector's Phone Number *
-                    </label>
-
-                    <input
-                        type="tel"
-                        id="collectorPhone"
-                        name="Collector Contact Number"
-                        placeholder="Enter collector's phone number"
-                        required
-                    >
+                    </div>
 
 
                     <hr>
@@ -487,6 +475,13 @@
 
                     <!-- ARRIVAL AND DEPARTURE -->
                     <h3>Arrival & Departure Arrangements 🚗</h3>
+
+                    <p class="small-note">
+                        Please select how the child will arrive and leave.
+                        Additional contact details will only be requested
+                        when someone other than the parent or guardian
+                        is responsible for transportation.
+                    </p>
 
 
                     <!-- ARRIVAL -->
@@ -502,27 +497,50 @@
                         required
                     >
                         <option value="">Select an arrival method</option>
+
                         <option value="Parent / Guardian drop-off">
                             Parent / Guardian drop-off
                         </option>
+
                         <option value="Public bus">
                             Public bus
                         </option>
+
                         <option value="Other approved arrangement">
                             Other approved arrangement
                         </option>
+
                     </select>
 
-                    <label for="arrivalPerson">
-                        Who will be bringing the child?
-                    </label>
 
-                    <input
-                        type="text"
-                        id="arrivalPerson"
-                        name="Arrival Person"
-                        placeholder="Enter person's name"
-                    >
+                    <!-- OTHER ARRIVAL DETAILS -->
+                    <fieldset id="arrivalOtherFields" hidden disabled>
+
+                        <label for="arrivalPerson">
+                            Name of person responsible for bringing the child *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="arrivalPerson"
+                            name="Arrival Person"
+                            placeholder="Enter person's full name"
+                            required
+                        >
+
+                        <label for="arrivalPhone">
+                            Contact number of person bringing the child *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="arrivalPhone"
+                            name="Arrival Contact Number"
+                            placeholder="Enter phone number"
+                            required
+                        >
+
+                    </fieldset>
 
 
                     <hr>
@@ -541,16 +559,51 @@
                         required
                     >
                         <option value="">Select a departure method</option>
+
                         <option value="Parent / Guardian pick-up">
                             Parent / Guardian pick-up
                         </option>
+
                         <option value="Public bus">
                             Public bus
                         </option>
+
                         <option value="Other approved arrangement">
                             Other approved arrangement
                         </option>
+
                     </select>
+
+
+                    <!-- OTHER DEPARTURE DETAILS -->
+                    <fieldset id="departureOtherFields" hidden disabled>
+
+                        <label for="collector">
+                            Full name of person collecting the child *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="collector"
+                            name="Authorised Collection Person"
+                            placeholder="Enter collector's full name"
+                            required
+                        >
+
+                        <label for="collectorPhone">
+                            Collector's phone number *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="collectorPhone"
+                            name="Collector Contact Number"
+                            placeholder="Enter collector's phone number"
+                            required
+                        >
+
+                    </fieldset>
+
 
                     <label for="transportNotes">
                         Additional transportation details
@@ -648,7 +701,7 @@
                         id="notes"
                         name="Additional Notes"
                         rows="4"
-                        placeholder="Let us know anything we should be aware of..."
+                        placeholder="Let us know anything we should be aware of. Include your plus-one's full name here if applicable."
                     ></textarea>
 
                 </fieldset>
@@ -676,7 +729,6 @@
     </main>
 
 
-
     <footer>
 
         <h2>Double the Birthday Fun! 💜</h2>
@@ -689,7 +741,7 @@
 
 
     <script src="script.js"></script>
+
 </body>
 
 </html>
-
