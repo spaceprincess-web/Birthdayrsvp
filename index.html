@@ -418,6 +418,52 @@
                     <hr>
 
 
+                    <!-- ALLERGIES & DIETARY REQUIREMENTS -->
+                    <h3>Allergies & Dietary Requirements ⚠️</h3>
+
+                    <p class="small-note">
+                        Does the child have any food allergies, dietary
+                        restrictions or other allergies we should know about?
+                    </p>
+
+                    <div class="choice-group">
+
+                        <label class="choice">
+                            <input
+                                type="radio"
+                                name="Has Allergies"
+                                value="Yes"
+                                required
+                            >
+                            Yes
+                        </label>
+
+                        <label class="choice">
+                            <input
+                                type="radio"
+                                name="Has Allergies"
+                                value="No"
+                            >
+                            No
+                        </label>
+
+                    </div>
+
+                    <label for="allergyDetails">
+                        Please describe the allergies or dietary requirements.
+                    </label>
+
+                    <textarea
+                        id="allergyDetails"
+                        name="Allergy and Dietary Details"
+                        rows="3"
+                        placeholder="Please provide details, or write N/A if none..."
+                    ></textarea>
+
+
+                    <hr>
+
+
                     <!-- EMERGENCY CONTACT FOR GUEST FORMS -->
                     <fieldset id="guestEmergencyFields" hidden disabled>
 
